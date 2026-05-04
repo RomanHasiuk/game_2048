@@ -1,13 +1,74 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html class="page" lang="en">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Miami</title>
-    <link rel="stylesheet" href="./styles/main.scss">
-    <script src="scripts/main.js" defer></script>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>2048</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="./styles/main.scss"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="../public/favicon_2048.svg" />
+    <script
+      src="scripts/main.js"
+      type="module"
+      defer
+    ></script>
   </head>
-  <body>
-    <h1>Landing Page</h1>
+  <body class="game">
+    <div class="game__watermark" id="game__watermark"></div>
+    <div class="game__container">
+      <div class="game__header">
+        <h1 class="game__logo">2048</h1>
+        <div class="game__scoreboard">
+          <div class="game__score-box">
+            <span class="game__score-label">Score</span>
+            <span class="game__score-current">0</span>
+          </div>
+          <div class="game__score-box">
+            <span class="game__score-label">Best</span>
+            <span class="game__score-best">0</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="game__controls">
+        <button class="game__button game__button--start" id="start-btn">Start</button>
+        <button class="game__button game__button--undo" id="undo-btn" disabled>Undo (5)</button>
+        <div class="game__moves">Moves: <span id="moves-count">0</span></div>
+        <button class="game__button game__button--theme" id="theme-btn" aria-label="Toggle Theme"></button>
+      </div>
+
+      <div class="game__wrapper">
+        <div class="game__message-container hidden">
+          <div class="game__message-content">
+            <p class="game__message game__message--lose hidden">You lose! Restart the game?</p>
+            <p class="game__message game__message--win hidden">Winner! Congrats! You did it!</p>
+            <p class="game__message game__message--start">Press "Start" to begin game. Good luck!</p>
+          </div>
+        </div>
+
+        <div class="field" id="game-board">
+          <div class="field__cell"></div><div class="field__cell"></div><div class="field__cell"></div><div class="field__cell"></div>
+          <div class="field__cell"></div><div class="field__cell"></div><div class="field__cell"></div><div class="field__cell"></div>
+          <div class="field__cell"></div><div class="field__cell"></div><div class="field__cell"></div><div class="field__cell"></div>
+          <div class="field__cell"></div><div class="field__cell"></div><div class="field__cell"></div><div class="field__cell"></div>
+        </div>
+      </div>
+
+      <footer class="game__footer">
+        Created by Roman Hasiuk &copy; <span id="current-year">2024</span>
+      </footer>
+    </div>
   </body>
 </html>
