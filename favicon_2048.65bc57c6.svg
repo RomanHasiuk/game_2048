@@ -3,10 +3,10 @@
     <rect x="0" y="0" width="256" height="256" rx="40" ry="40" fill="#edc22e"></rect>
 
     <g transform="translate(130, 157) scale(1.6, 1.4)">
-        <text text-anchor="middle" fill="#ba921a" font-family="'Golos Text', Arial, sans-serif" font-weight="bold" font-size="60px">2048</text>
+        <text text-anchor="middle" fill="#ba921a" font-family="'Montserrat', 'Arial', sans-serif" font-weight="bold" font-size="60px">2048</text>
     </g>
 
     <g transform="translate(128, 147) scale(1.6, 1.4)">
-        <text text-anchor="middle" fill="white" font-family="'Golos Text', Arial, sans-serif" font-weight="bold" font-size="60px">2048</text>
+        <text text-anchor="middle" fill="white" font-family="'Montserrat', 'Arial', sans-serif" font-weight="bold" font-size="60px">2048</text>
     </g>
 </svg>
